@@ -1,0 +1,36 @@
+{
+  "version": "2.0",
+  "dataset_id": "on008861",
+  "source": "openneuro",
+  "source_id": "ds008861",
+  "title": "MEG and Structural MRI Dataset: Attended and Ignored Speech-Like Sounds",
+  "authors": {
+    "[Unspecified1]": {},
+    "[Unspecified2]": {}
+  },
+  "license": "CC0",
+  "dataset_type": "raw",
+  "related_identifiers": [
+    {
+      "identifier": "10.18112/openneuro.ds008861.v1.0.0",
+      "identifier_type": "DOI",
+      "relation_type": "IsIdenticalTo"
+    }
+  ],
+  "pipeline_stage": "seeded",
+  "bids_version": "1.7.0",
+  "recording_modality": [
+    "anat",
+    "meg"
+  ],
+  "datatypes": [
+    "anat",
+    "meg"
+  ],
+  "funding_references": [
+    {
+      "funder_name": "The study was supported by the Russian Science Foundation (project N 25-18-00739)."
+    }
+  ],
+  "acknowledgements": "We sincerely thank all of volunteers who participated in this study."
+}
