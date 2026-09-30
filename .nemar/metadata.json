@@ -1,13 +1,41 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "MEG and Structural MRI Dataset: Attended and Ignored Speech-Like Sounds",
+  "description": "This dataset contains magnetoencephalography (MEG) and structural MRI recordings from children listening to synthetic vowel-like and non-vowel sounds that varied in periodicity and formant structure. Two conditions are included: an attended condition, in which participants detected a brief silent gap in the stimulus, and an ignored condition, in which they passively listened while watching a silent video. The data support research on auditory processing, attention, speech-related acoustic features and MEG source reconstruction.",
+  "methods_description": "MEG was recorded with an Elekta Neuromag VectorView 306-sensor system at 1000 Hz, together with structural MRI processed in FreeSurfer. Preprocessing used MaxFilter (tSSS, movement compensation) and MNE-Python (filtering, SSP artifact removal, epoching from -200 to 800 ms). Source reconstruction used a single-layer BEM, an oct6 source space and sLORETA with a common inverse operator across conditions.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
     "[Unspecified1]": {},
     "[Unspecified2]": {}
   },
+  "keywords": [
+    {
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Auditory Perception",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Attention",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "vowel-like sounds"
+    },
+    {
+      "term": "source reconstruction"
+    },
+    {
+      "term": "children"
+    },
+    {
+      "term": "structural MRI"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008861.v1.0.0",
@@ -32,13 +60,13 @@
     }
   ],
   "resource_type_general": "Dataset",
+  "resource_type_specific": "Structural MRI Dataset",
   "modalities": [
     "anat",
     "meg"
   ],
-  "resource_type_specific": "Structural MRI Dataset",
   "sizes": [
-    "36 B (1 files)"
+    "48.98 GB (40 files)"
   ],
   "formats": [
     ".fif",
@@ -48,39 +76,6 @@
     ".py",
     ".tsv",
     ".yml"
-  ],
-  "description": "This dataset comprises magnetoencephalography (MEG) and structural MRI recordings collected from children to investigate the neural processing of vowel-like acoustic features under attended and ignored listening conditions. Synthetic stimuli varying in periodicity and formant structure were presented while participants either actively detected embedded silent gaps or passively ignored the sounds. The dataset supports research on auditory attention, speech-related acoustic processing, and MEG source reconstruction using individual anatomical models.",
-  "methods_description": "MEG data were recorded with a 306-channel Elekta Neuromag VectorView system at 1000 Hz, with continuous head-position indicator (cHPI) monitoring. Preprocessing included temporal signal-space separation (tSSS), movement compensation, filtering, SSP artifact removal, and epoching from -200 to 800 ms relative to stimulus onset, using Elekta MaxFilter and MNE-Python. Structural MRI data were processed with FreeSurfer for cortical reconstruction, and source reconstruction used a single-layer BEM model, oct6 source space, and sLORETA inverse estimation.",
-  "keywords": [
-    {
-      "term": "MEG"
-    },
-    {
-      "term": "Magnetoencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
-    },
-    {
-      "term": "Auditory Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001307"
-    },
-    {
-      "term": "Attention",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
-    },
-    {
-      "term": "Speech Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013067"
-    },
-    {
-      "term": "source reconstruction"
-    },
-    {
-      "term": "children"
-    }
   ],
   "source_hash": "b4b4aea2e2b0b86fe7ef4f61f82c06225e46d89c401c07e420fd663e267a7367"
 }
