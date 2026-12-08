@@ -2,12 +2,43 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "MEG and Structural MRI Dataset: Attended and Ignored Speech-Like Sounds",
+  "description": "This dataset contains magnetoencephalography (MEG) and structural MRI recordings from children listening to synthetic vowel-like and non-vowel sounds that vary in periodicity and formant structure. Two conditions were tested: an attended condition requiring detection of a brief silent gap, and an ignored condition in which attention was directed to a silent visual stimulus. It also includes FreeSurfer anatomical derivatives, preprocessed MEG data and processing scripts for source reconstruction.",
+  "methods_description": "MEG was recorded with an Elekta Neuromag VectorView 306-sensor system at 1000 Hz with cHPI head tracking. Preprocessing used MaxFilter tSSS with movement compensation, filtering, and SSP artifact removal in MNE-Python. Epochs spanned -200 to 800 ms around stimulus onset. Source reconstruction used FreeSurfer-derived surfaces, a single-layer BEM, an oct6 source space and sLORETA.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
     "[Unspecified1]": {},
     "[Unspecified2]": {}
   },
+  "keywords": [
+    {
+      "term": "MEG"
+    },
+    {
+      "term": "structural MRI"
+    },
+    {
+      "term": "auditory attention"
+    },
+    {
+      "term": "vowel-like sounds"
+    },
+    {
+      "term": "speech perception"
+    },
+    {
+      "term": "children"
+    },
+    {
+      "term": "source reconstruction"
+    },
+    {
+      "term": "periodicity"
+    },
+    {
+      "term": "formant structure"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008861.v1.0.1",
@@ -23,6 +54,11 @@
       "identifier": "https://nemar.org/dataset/on008861",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.18112/openneuro.ds008861.v1.0.0",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "funding_references": [
@@ -32,11 +68,11 @@
     }
   ],
   "resource_type_general": "Dataset",
+  "resource_type_specific": "Structural MRI Dataset",
   "modalities": [
     "anat",
     "meg"
   ],
-  "resource_type_specific": "Structural MRI Dataset",
   "sizes": [
     "72.77 GB (109 files)"
   ],
@@ -49,41 +85,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "This dataset contains magnetoencephalography (MEG) and structural MRI recordings from children listening to synthetic vowel-like and non-vowel sounds that varied in periodicity and formant structure. Two conditions were used: an attended condition, in which participants detected a brief silent gap in the sound, and an ignored condition, in which they passively listened while watching a silent video. The data support research on auditory processing, attention, and speech-related neural responses, including MEG source reconstruction.",
-  "methods_description": "MEG was recorded with an Elekta Neuromag VectorView system (306 sensors) at 1000 Hz, together with structural MRI. Preprocessing used MaxFilter (tSSS, movement compensation) and MNE-Python (filtering, SSP artifact removal, epoching from -200 to 800 ms). Cortical surfaces were reconstructed with FreeSurfer. Source reconstruction used a single-layer BEM, an oct6 source space, and sLORETA.",
-  "keywords": [
-    {
-      "term": "MEG"
-    },
-    {
-      "term": "structural MRI"
-    },
-    {
-      "term": "auditory attention"
-    },
-    {
-      "term": "vowel-like sounds"
-    },
-    {
-      "term": "children"
-    },
-    {
-      "term": "source reconstruction"
-    },
-    {
-      "term": "speech perception"
-    },
-    {
-      "term": "periodicity"
-    },
-    {
-      "term": "formant structure"
-    },
-    {
-      "term": "Magnetoencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
-    }
-  ],
-  "source_hash": "b4b4aea2e2b0b86fe7ef4f61f82c06225e46d89c401c07e420fd663e267a7367"
+  "source_hash": "93e817492d37e55d02f0231065eb0eb3e87ee6ea83fa9aebf18b57dc415383cb"
 }
