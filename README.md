@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.on008861-blue)](https://doi.org/10.82901/nemar.on008861)
+
 # Project name:
 
 **MEG and Structural MRI Dataset: Attended and Ignored Speech-Like Sounds**
