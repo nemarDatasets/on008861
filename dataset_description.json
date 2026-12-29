@@ -1,24 +1,26 @@
 {
-  "Name": "MEG and Structural MRI Dataset: Attended and Ignored Speech-Like Sounds",
-  "BIDSVersion": "1.7.0",
-  "DatasetType": "raw",
+  "Acknowledgements": "We sincerely thank all of volunteers who participated in this study.",
   "Authors": [
     "[Unspecified1]",
     "[Unspecified2]"
   ],
-  "Acknowledgements": "We sincerely thank all of volunteers who participated in this study.",
-  "License": "CC0",
-  "Funding": [
-    "The study was supported by the Russian Science Foundation (project N 25-18-00739)."
-  ],
+  "BIDSVersion": "1.7.0",
+  "DatasetDOI": "10.82901/nemar.on008861",
+  "DatasetType": "raw",
   "EthicsApprovals": [
     "The study was conducted in accordance with the applicable ethical standards.  All participants or their legal representatives provided informed consent, as applicable."
   ],
-  "DatasetDOI": "10.82901/nemar.on008861",
+  "Funding": [
+    "The study was supported by the Russian Science Foundation (project N 25-18-00739)."
+  ],
+  "License": "CC0",
+  "Name": "MEG+EEG and Structural MRI Dataset: Attended and Ignored Speech-Like Sounds",
   "SourceDatasets": [
     {
-      "DOI": "doi:10.18112/openneuro.ds008861.v1.0.0"
+      "DOI": "doi:10.18112/openneuro.ds008861.v1.0.1",
+      "URL": "https://openneuro.org/datasets/ds008861/versions/1.0.1",
+      "Version": "1.0.1"
     }
   ],
-  "Version": "1.0.0"
+  "Version": "2.0.0"
 }
